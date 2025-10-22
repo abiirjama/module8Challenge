@@ -1,0 +1,15 @@
+/workspaces/module8Challenge/module8Challenge/bin/Debug/net8.0/module8Challenge
+/workspaces/module8Challenge/module8Challenge/bin/Debug/net8.0/module8Challenge.deps.json
+/workspaces/module8Challenge/module8Challenge/bin/Debug/net8.0/module8Challenge.runtimeconfig.json
+/workspaces/module8Challenge/module8Challenge/bin/Debug/net8.0/module8Challenge.dll
+/workspaces/module8Challenge/module8Challenge/bin/Debug/net8.0/module8Challenge.pdb
+/workspaces/module8Challenge/module8Challenge/obj/Debug/net8.0/module8Challenge.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/module8Challenge/module8Challenge/obj/Debug/net8.0/module8Challenge.AssemblyInfoInputs.cache
+/workspaces/module8Challenge/module8Challenge/obj/Debug/net8.0/module8Challenge.AssemblyInfo.cs
+/workspaces/module8Challenge/module8Challenge/obj/Debug/net8.0/module8Challenge.csproj.CoreCompileInputs.cache
+/workspaces/module8Challenge/module8Challenge/obj/Debug/net8.0/module8Challenge.sourcelink.json
+/workspaces/module8Challenge/module8Challenge/obj/Debug/net8.0/module8Challenge.dll
+/workspaces/module8Challenge/module8Challenge/obj/Debug/net8.0/refint/module8Challenge.dll
+/workspaces/module8Challenge/module8Challenge/obj/Debug/net8.0/module8Challenge.pdb
+/workspaces/module8Challenge/module8Challenge/obj/Debug/net8.0/module8Challenge.genruntimeconfig.cache
+/workspaces/module8Challenge/module8Challenge/obj/Debug/net8.0/ref/module8Challenge.dll
